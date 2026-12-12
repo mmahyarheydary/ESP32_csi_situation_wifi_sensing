@@ -1,5 +1,4 @@
 # ESP32_csi_situation_wifi_sensing
-# ESP32 Wi-Fi CSI Situation Sensing
 A Wi-Fi Channel State Information (CSI) situation sensing project on ESP32 that analyzes wave variations over time from CSI data exchanged between the ESP32 and a Wi-Fi router to classify three states—**no human present**, standing, and walking—achieving an error rate of under 10% across tests conducted at a 3-meter range, with standalone on-device inference without requiring a laptop connection.
 
 > Operational, Testing & Measurement Notes:
